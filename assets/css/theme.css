@@ -1188,9 +1188,20 @@ h1, h2, h3, h4, h5, h6 {
 
 .audit-figure img {
   display: block;
-  width: 100%;
+  width: auto;
   height: auto;
+  max-width: 100%;
+  max-height: min(360px, 55vh);
   border: 1px solid var(--line);
+}
+
+.audit-intents {
+  max-width: 78ch;
+  padding-inline-start: 1.4rem;
+}
+
+.audit-intents li + li {
+  margin-top: 0.75rem;
 }
 
 .audit-figure figcaption {
