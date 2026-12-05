@@ -1209,29 +1209,3 @@ h1, h2, h3, h4, h5, h6 {
   color: var(--muted);
   font-size: 0.875rem;
 }
-
-.works-visual-carousel .carousel-controls:not([hidden]) {
-  margin: 0 0 16px;
-}
-
-.works-visual-carousel :is(.carousel-track, .work-card, .work-image, .carousel-controls button) {
-  border-radius: 0;
-}
-
-.works-visual-carousel .work-image {
-  aspect-ratio: 4 / 5;
-  height: auto;
-  padding: clamp(8px, 1.4vw, 18px);
-}
-
-.works-visual-carousel .work-image img {
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
-}
-
-@media (min-width: 1200px) {
-  .works-visual-carousel .carousel-track {
-    grid-auto-columns: calc((100% - 3 * var(--carousel-gap)) / 4);
-  }
-}
