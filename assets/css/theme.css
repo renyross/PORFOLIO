@@ -1133,3 +1133,68 @@ h1, h2, h3, h4, h5, h6 {
   height: 100%;
   object-fit: contain;
 }
+
+.audit-page {
+  max-width: 1080px;
+  margin-inline: auto;
+  padding-top: 40px;
+}
+
+.audit-section {
+  border-top: 1px solid var(--line);
+  padding: 28px 0;
+  scroll-margin-top: 90px;
+}
+
+.audit-section h2 {
+  margin-bottom: 16px;
+  font-size: clamp(24px, 4vw, 36px);
+}
+
+.audit-section h3 {
+  margin-top: 24px;
+}
+
+.audit-section p {
+  max-width: 78ch;
+  overflow-wrap: anywhere;
+}
+
+.audit-metrics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 170px), 1fr));
+  gap: 12px;
+  margin: 24px 0;
+}
+
+.audit-metrics > div {
+  display: flex;
+  flex-direction: column-reverse;
+  justify-content: flex-end;
+  gap: 4px;
+  padding: 16px;
+  border: 1px solid var(--line);
+}
+
+.audit-metrics dd {
+  margin: 0;
+  font-size: 32px;
+  font-weight: 800;
+}
+
+.audit-figure {
+  margin: 24px 0;
+}
+
+.audit-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+}
+
+.audit-figure figcaption {
+  margin-top: 8px;
+  color: var(--muted);
+  font-size: 0.875rem;
+}
